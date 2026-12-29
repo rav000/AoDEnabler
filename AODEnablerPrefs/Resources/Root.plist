@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>items</key>
+    <array>
+        <dict>
+            <key>cell</key><string>PSGroupCell</string>
+            <key>footerText</key><string>Enable main option, adds "j8/Omm6s1lsmTDFsXjsBfA" key to Gestalt.</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>Enable</string>
+            <key>key</key><string>enableAOD</string>
+            <key>defaults</key><string>com.dra.aodenabler</string>
+            <key>default</key><false/>
+        </dict>
+
+        <dict>
+            <key>cell</key><string>PSGroupCell</string>
+            <key>footerText</key><string>Adds disableFlipbook to fix no display issue when AOD being enabled (required).</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>Fix Flipbook</string>
+            <key>key</key><string>disableFlipbookFix</string>
+            <key>defaults</key><string>com.dra.aodenabler</string>
+            <key>default</key><false/>
+        </dict>
+
+        <dict>
+            <key>cell</key><string>PSGroupCell</string>
+            <key>footerText</key><string>Doesn't really know what it does, but it *may* required for devices with LCD displays.</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>Fix Backlight Watchdogs</string>
+            <key>key</key><string>disableWatchdogsFix</string>
+            <key>defaults</key><string>com.dra.aodenabler</string>
+            <key>default</key><false/>
+        </dict>
+
+        <dict>
+            <key>cell</key><string>PSGroupCell</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSButtonCell</string>
+            <key>label</key><string>Reset Gestalt</string>
+            <key>action</key><string>resetGestalt</string>
+        </dict>
+    </array>
+    <key>title</key>
+    <string>AODEnabler</string>
+</dict>
+</plist>

@@ -1,0 +1,9 @@
+Package: com.dra.aodenabler
+Name: AODEnabler
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: Enable AOD on unsupported devices, with flipbook and watchdog fixes.
+Maintainer: dra
+Author: dra
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
